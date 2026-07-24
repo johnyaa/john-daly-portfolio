@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="John Daly's applied economics and data analysis portfolio.">
+  <title>John Daly | Applied Economics Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="John Daly, home">JD<span>.</span></a>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-resume" href="./assets/John_Daly_Resume.pdf" target="_blank" rel="noreferrer">View Resume</a>
+    </nav>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-kicker reveal">Applied economics · Data · Policy</div>
+      <h1 id="hero-title" class="reveal">Turning data into <em>practical insights</em></h1>
+      <div class="hero-bottom reveal">
+        <p>I’m John Daly, an applied economist and data analyst studying how policy, markets, and place shape environmental and public outcomes.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work</a>
+          <a class="text-link" href="mailto:jfdaly7@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-rule" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="signal-strip" aria-label="Areas of experience">
+      <div><strong>Applied Economics</strong><span>Economic and policy analysis</span></div>
+      <div><strong>Data Analysis</strong><span>Regression, panel data, and survey research</span></div>
+      <div><strong>Spatial Research</strong><span>Regional planning</span></div>
+      <div><strong>Research Tools</strong><span>R, Stata, and ArcGIS Pro</span></div>
+    </section>
+
+    <section class="work section-shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / Selected work</p>
+        <div>
+          <h2 id="work-title">Research built for the real world.</h2>
+          <p>Selected projects spanning econometrics, spatial analysis, data engineering, and policy communication.</p>
+        </div>
+      </div>
+
+      <article class="project reveal">
+        <div class="project-number">01</div>
+        <div class="project-main">
+          <p class="project-type">Major research paper · Econometrics</p>
+          <h3>Markets, policy, and land-use change in Brazil</h3>
+          <p class="project-summary">A municipality-level study of how commodity prices and conservation policies shaped deforestation, agricultural conversion, and greenhouse-gas emissions from 2000–2019.</p>
+          <div class="tags" aria-label="Tools and methods"><span>R</span><span>Panel fixed effects</span><span>SEEG</span><span>MapBiomas</span></div>
+        </div>
+        <div class="project-outcome">
+          <p class="micro-label">Research signal</p>
+          <p>Five linked land-use and emissions models, estimated with municipality and year fixed effects.</p>
+          <a href="./papers/Brazil_Land_Use_Emissions_Analysis.pdf" target="_blank" rel="noreferrer">Read paper <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-number">02</div>
+        <div class="project-main">
+          <p class="project-type">National data analysis · Record linkage</p>
+          <h3>What drives Farm to School implementation?</h3>
+          <p class="project-summary">Linked the 2019 Farm to School Census with district demographics through a reproducible fuzzy-matching workflow, then modeled adoption of salad bars, local food, and agricultural education.</p>
+          <div class="tags" aria-label="Tools and methods"><span>R</span><span>Jaro–Winkler</span><span>Regression</span><span>Data validation</span></div>
+        </div>
+        <div class="project-outcome">
+          <p class="micro-label">Key finding</p>
+          <p>Longer-running programs were associated with broader implementation of Farm to School activities.</p>
+          <a href="./papers/F2S_Program_Analysis.pdf" target="_blank" rel="noreferrer">Read report <span>↗</span></a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-number">03</div>
+        <div class="project-main">
+          <p class="project-type">Regional planning · GIS</p>
+          <h3>Lower Connecticut River Valley brownfields</h3>
+          <p class="project-summary">Built a decision-ready inventory across 17 towns by reconciling federal, state, municipal, and property sources, then layered flood, environmental-justice, and opportunity-zone risks for prioritization.</p>
+          <div class="tags" aria-label="Tools and methods"><span>ArcGIS Pro</span><span>Excel</span><span>EPA &amp; CT DEEP</span><span>Site prioritization</span></div>
+        </div>
+        <div class="project-outcome">
+          <p class="micro-label">Applied impact</p>
+          <p>Created a regional inventory of more than 435 brownfield sites across 17 towns, helping the Lower Connecticut River Valley Council of Governments review cleanup needs and prioritize sites for future assessment and redevelopment.</p>
+          <a href="./papers/LowerRiver_Brownfield_Inventory_Presentation.pdf" target="_blank" rel="noreferrer">View project <span>↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="approach" aria-labelledby="approach-title">
+      <div class="section-shell">
+        <p class="eyebrow reveal">02 / How I work</p>
+        <h2 id="approach-title" class="reveal">Rigorous enough for research.<br>Clear enough for action.</h2>
+        <div class="approach-grid">
+          <div class="approach-item reveal"><span>01</span><h3>Frame</h3><p>Turn a broad policy or business question into measurable outcomes and a defensible baseline.</p></div>
+          <div class="approach-item reveal"><span>02</span><h3>Build</h3><p>Clean, link, validate, and document data so the analysis is trustworthy and reproducible.</p></div>
+          <div class="approach-item reveal"><span>03</span><h3>Analyze</h3><p>Use the method that best fits the question, including regression, panel data, GIS, and survey analysis.</p></div>
+          <div class="approach-item reveal"><span>04</span><h3>Translate</h3><p>Explain what the results show, what remains uncertain, and how the findings can inform the next step.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-shell" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / About</p>
+        <div>
+          <h2 id="about-title">Economics with a sense of place.</h2>
+          <p>I earned my M.S. in Applied and Resource Economics from the University of Connecticut in 2025, graduating with a 3.9 GPA after completing my B.S. in the same field. My work sits where economics, environmental policy, and data meet.</p>
+          <p>I’m especially interested in roles where careful analysis can improve public decisions in energy, resilience, sustainability, economic consulting, and applied research.</p>
+        </div>
+      </div>
+      <div class="capabilities reveal">
+        <div><p class="micro-label">Analysis</p><p>R · Stata · Python · SQL · Excel</p></div>
+        <div><p class="micro-label">Methods</p><p>Panel econometrics · Record linkage · Survey analysis · Cost-benefit framing</p></div>
+        <div><p class="micro-label">Spatial &amp; communication</p><p>ArcGIS Pro · Data visualization · Research writing · Stakeholder presentations</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell reveal">
+        <p class="eyebrow">04 / Contact</p>
+        <h2 id="contact-title">Let’s put good evidence<br>to work.</h2>
+        <p>I’m open to applied economics, analytics, environmental policy, and consulting opportunities.</p>
+        <div class="contact-links">
+          <a href="mailto:jfdaly7@gmail.com">jfdaly7@gmail.com <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/john-daly-726313196" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a href="./assets/John_Daly_Resume.pdf" target="_blank" rel="noreferrer">Résumé <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> John Daly</p>
+    <p>Applied economist · Bethel, Connecticut</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
